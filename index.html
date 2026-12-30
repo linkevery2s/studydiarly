@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 
@@ -385,7 +384,6 @@
       line-height: 1;
     }
 
-    /* モーダル共通 */
     .overlay {
       position: fixed;
       z-index: 20;
@@ -858,6 +856,23 @@
         min-height: 49px;
       }
     }
+
+    /* 統計・目標は画面中央に表示 */
+    #statsOverlay,
+    #goalOverlay,
+    #goalEditOverlay {
+      align-items: center;
+      justify-content: center;
+    }
+
+    #statsOverlay .sheet,
+    #goalOverlay .sheet,
+    #goalEditOverlay .sheet {
+      width: 100%;
+      max-width: 500px;
+      max-height: 85vh;
+      border-radius: 20px;
+    }
   </style>
 </head>
 
@@ -946,8 +961,7 @@
                 <span class="study-hint">英語・リスニング・リーディングなど</span>
               </div>
               <div class="study-input-wrap">
-                <input class="study-input" type="number" id="minutes-toeic"
-                  min="0" max="1440" step="1" placeholder="0">
+                <input class="study-input" type="number" id="minutes-toeic" min="0" max="1440" step="1" placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
@@ -958,8 +972,7 @@
                 <span class="study-hint">数学の勉強・過去問など</span>
               </div>
               <div class="study-input-wrap">
-                <input class="study-input" type="number" id="minutes-math"
-                  min="0" max="1440" step="1" placeholder="0">
+                <input class="study-input" type="number" id="minutes-math" min="0" max="1440" step="1" placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
@@ -970,8 +983,8 @@
                 <span class="study-hint">『銀の匙』をじっくり読む</span>
               </div>
               <div class="study-input-wrap">
-                <input class="study-input" type="number" id="minutes-japanese"
-                  min="0" max="1440" step="1" placeholder="0">
+                <input class="study-input" type="number" id="minutes-japanese" min="0" max="1440" step="1"
+                  placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
@@ -982,8 +995,7 @@
                 <span class="study-hint">研究・執筆・文献調査など</span>
               </div>
               <div class="study-input-wrap">
-                <input class="study-input" type="number" id="minutes-paper"
-                  min="0" max="1440" step="1" placeholder="0">
+                <input class="study-input" type="number" id="minutes-paper" min="0" max="1440" step="1" placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
@@ -994,8 +1006,7 @@
                 <span class="study-hint">ストレッチなど</span>
               </div>
               <div class="study-input-wrap">
-                <input class="study-input" type="number" id="minutes-other"
-                  min="0" max="1440" step="1" placeholder="0">
+                <input class="study-input" type="number" id="minutes-other" min="0" max="1440" step="1" placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
@@ -1052,8 +1063,7 @@
                 写真はこのブラウザ内に保存されます。
               </div>
 
-              <button type="button" class="small-btn" id="removePhotoBtn"
-                style="margin-top:7px;display:none;">
+              <button type="button" class="small-btn" id="removePhotoBtn" style="margin-top:7px;display:none;">
                 写真を削除
               </button>
             </div>
@@ -1062,8 +1072,7 @@
 
         <div class="field">
           <label for="recordComment">所感・メモ</label>
-          <textarea id="recordComment"
-            placeholder="今日の学習で感じたこと、明日への課題など"></textarea>
+          <textarea id="recordComment" placeholder="今日の学習で感じたこと、明日への課題など"></textarea>
         </div>
 
         <div class="form-buttons">
@@ -1073,8 +1082,7 @@
           <button type="submit" class="save-btn">保存する</button>
         </div>
 
-        <button type="button" class="delete-btn" id="deleteRecordBtn"
-          style="display:none;">
+        <button type="button" class="delete-btn" id="deleteRecordBtn" style="display:none;">
           この記録を削除
         </button>
 
@@ -1158,8 +1166,7 @@
 
       <div class="field">
         <label for="goalTextInput">目標・将来の姿</label>
-        <textarea id="goalTextInput"
-          placeholder="達成したい目標を書いてみよう"></textarea>
+        <textarea id="goalTextInput" placeholder="達成したい目標を書いてみよう"></textarea>
       </div>
 
       <div class="field">
@@ -1176,8 +1183,7 @@
 
             <div class="notice">目標をイメージできる写真や画像を選ぼう。</div>
 
-            <button type="button" class="small-btn" id="removeGoalPhotoBtn"
-              style="margin-top:7px;">
+            <button type="button" class="small-btn" id="removeGoalPhotoBtn" style="margin-top:7px;">
               画像を削除
             </button>
           </div>
@@ -1230,32 +1236,32 @@
 
     const quotes = [
       {
-        text: "千里の道も一歩から。",
-        author: "老子"
+        text: "孤独は人を聡明にする。それに耐えられる人でないと偉業は達成できない。",
+        author: "美輪明宏"
       },
       {
-        text: "学問に王道なし。",
-        author: "ユークリッド"
+        text: "人は時に健気に生きているだけで誰かを救っていることがある。",
+        author: "東野圭吾"
       },
       {
-        text: "天才とは、1％のひらめきと99％の努力である。",
-        author: "トーマス・エジソン"
+        text: "上手くいっている時ほど、謙虚な気持ちを忘れずに",
+        author: "-"
       },
       {
-        text: "未来を予測する最良の方法は、未来を創ることだ。",
-        author: "ピーター・ドラッカー"
+        text: "努力は夢中に勝てない。",
+        author: "-"
       },
       {
-        text: "偉大なことを成し遂げるには、行動するだけだ。",
-        author: "アントワーヌ・ド・サン＝テグジュペリ"
+        text: "感謝の気持ちを忘れずに。",
+        author: "-"
       },
       {
         text: "継続は力なり。",
         author: "ことわざ"
       },
       {
-        text: "学ぶことをやめたら、教えることをやめなければならない。",
-        author: "ロジェ・ルメール"
+        text: "Appleが電話を再発明する。",
+        author: "スティーブ・ジョブズ"
       }
     ];
 
@@ -1715,7 +1721,7 @@
         button.classList.toggle(
           "active",
           Number(button.dataset.sleep) === Number(selectedSleep)
-            && selectedSleep !== null
+          && selectedSleep !== null
         );
       });
     }
@@ -1808,7 +1814,7 @@
       const total = items.reduce((sum, item) => sum + item.minutes, 0);
 
       if (total === 0 && !selectedSleep && !currentPhoto &&
-          !document.getElementById("recordComment").value.trim()) {
+        !document.getElementById("recordComment").value.trim()) {
         alert("学習時間や睡眠、写真、所感のいずれかを入力してください。");
         return;
       }
@@ -2177,4 +2183,5 @@
   </script>
 
 </body>
+
 </html>
