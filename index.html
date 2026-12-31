@@ -31,12 +31,9 @@
       --shadow: 0 4px 18px rgba(40, 75, 50, .07);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
-    html,
-    body {
+    html, body {
       margin: 0;
       width: 100%;
       max-width: 100%;
@@ -48,16 +45,8 @@
       color: var(--text);
     }
 
-    button,
-    input,
-    textarea,
-    select {
-      font: inherit;
-    }
-
-    button {
-      cursor: pointer;
-    }
+    button, input, textarea, select { font: inherit; }
+    button { cursor: pointer; }
 
     .app {
       width: 100%;
@@ -67,7 +56,6 @@
       padding: 16px 15px 100px;
     }
 
-    /* ヘッダー */
     header {
       display: flex;
       align-items: center;
@@ -107,18 +95,13 @@
       color: #fff;
     }
 
-    /* カレンダー */
-    .calendar-card,
-    .record-card,
-    .quote-card {
+    .calendar-card, .record-card, .quote-card {
       background: var(--card);
       border-radius: 18px;
       box-shadow: var(--shadow);
     }
 
-    .calendar-card {
-      padding: 17px 14px 14px;
-    }
+    .calendar-card { padding: 17px 14px 14px; }
 
     .month-head {
       display: flex;
@@ -127,15 +110,8 @@
       margin-bottom: 16px;
     }
 
-    .month-title {
-      font-size: 18px;
-      font-weight: 800;
-    }
-
-    .month-nav {
-      display: flex;
-      gap: 8px;
-    }
+    .month-title { font-size: 18px; font-weight: 800; }
+    .month-nav { display: flex; gap: 8px; }
 
     .month-nav button {
       width: 34px;
@@ -147,8 +123,7 @@
       font-size: 18px;
     }
 
-    .week,
-    .days {
+    .week, .days {
       display: grid;
       grid-template-columns: repeat(7, minmax(0, 1fr));
       text-align: center;
@@ -161,13 +136,8 @@
       font-weight: 700;
     }
 
-    .week span:first-child {
-      color: #d77a7a;
-    }
-
-    .week span:last-child {
-      color: #7193c7;
-    }
+    .week span:first-child { color: #d77a7a; }
+    .week span:last-child { color: #7193c7; }
 
     .day {
       position: relative;
@@ -205,21 +175,10 @@
       font-weight: 800;
     }
 
-    .day.other-month {
-      color: #c5cec8;
-    }
-
-    .day.sunday {
-      color: #d77a7a;
-    }
-
-    .day.saturday {
-      color: #7193c7;
-    }
-
-    .day.selected {
-      color: var(--text);
-    }
+    .day.other-month { color: #c5cec8; }
+    .day.sunday { color: #d77a7a; }
+    .day.saturday { color: #7193c7; }
+    .day.selected { color: var(--text); }
 
     .day .dot {
       width: 5px;
@@ -229,7 +188,6 @@
       background: var(--orange);
     }
 
-    /* 日別記録 */
     .section-head {
       display: flex;
       align-items: center;
@@ -237,15 +195,8 @@
       margin: 23px 2px 12px;
     }
 
-    .section-title {
-      font-size: 16px;
-      font-weight: 800;
-    }
-
-    .section-sub {
-      color: var(--muted);
-      font-size: 12px;
-    }
+    .section-title { font-size: 16px; font-weight: 800; }
+    .section-sub { color: var(--muted); font-size: 12px; }
 
     .record-list {
       display: flex;
@@ -253,9 +204,7 @@
       gap: 11px;
     }
 
-    .record-card {
-      padding: 16px;
-    }
+    .record-card { padding: 16px; }
 
     .record-total {
       display: flex;
@@ -271,10 +220,7 @@
       font-size: 20px;
     }
 
-    .record-total span {
-      color: var(--muted);
-      font-size: 12px;
-    }
+    .record-total span { color: var(--muted); font-size: 12px; }
 
     .record-subjects {
       display: flex;
@@ -343,7 +289,6 @@
       line-height: 1.8;
     }
 
-    /* 格言 */
     .quote-card {
       margin-top: 20px;
       padding: 17px;
@@ -358,19 +303,9 @@
       letter-spacing: .08em;
     }
 
-    .quote-text {
-      font-size: 14px;
-      line-height: 1.8;
-      font-weight: 700;
-    }
+    .quote-text { font-size: 14px; line-height: 1.8; font-weight: 700; }
+    .quote-author { margin-top: 7px; color: var(--muted); font-size: 11px; }
 
-    .quote-author {
-      margin-top: 7px;
-      color: var(--muted);
-      font-size: 11px;
-    }
-
-    /* 投稿ボタン */
     .fab {
       position: fixed;
       z-index: 5;
@@ -389,10 +324,7 @@
       box-shadow: 0 5px 18px rgba(45, 105, 65, .25);
     }
 
-    .fab span {
-      font-size: 20px;
-      line-height: 1;
-    }
+    .fab span { font-size: 20px; line-height: 1; }
 
     .overlay {
       position: fixed;
@@ -405,9 +337,7 @@
       background: rgba(20, 35, 25, .42);
     }
 
-    .overlay.show {
-      display: flex;
-    }
+    .overlay.show { display: flex; }
 
     .sheet {
       width: 100%;
@@ -429,10 +359,7 @@
       margin-bottom: 18px;
     }
 
-    .sheet-title {
-      font-size: 18px;
-      font-weight: 800;
-    }
+    .sheet-title { font-size: 18px; font-weight: 800; }
 
     .close-btn {
       width: 32px;
@@ -444,15 +371,9 @@
       font-size: 20px;
     }
 
-    /* フォーム */
-    .field {
-      width: 100%;
-      min-width: 0;
-      margin: 15px 0;
-    }
+    .field { width: 100%; min-width: 0; margin: 15px 0; }
 
-    .field label,
-    .field-label {
+    .field label, .field-label {
       display: block;
       margin-bottom: 8px;
       color: var(--text);
@@ -488,18 +409,9 @@
       appearance: none;
     }
 
-    .field textarea {
-      min-height: 85px;
-      resize: vertical;
-      line-height: 1.6;
-    }
+    .field textarea { min-height: 85px; resize: vertical; line-height: 1.6; }
 
-    /* 科目入力 */
-    .study-list {
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
+    .study-list { display: flex; flex-direction: column; gap: 9px; }
 
     .study-row {
       display: grid;
@@ -512,10 +424,7 @@
       background: #fbfdfb;
     }
 
-    .study-name {
-      font-size: 14px;
-      font-weight: 700;
-    }
+    .study-name { font-size: 14px; font-weight: 700; }
 
     .study-hint {
       display: block;
@@ -525,11 +434,7 @@
       font-weight: 400;
     }
 
-    .study-input-wrap {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
+    .study-input-wrap { display: flex; align-items: center; gap: 5px; }
 
     .study-input {
       width: 100%;
@@ -542,10 +447,7 @@
       font-size: 16px;
     }
 
-    .study-unit {
-      color: var(--muted);
-      font-size: 12px;
-    }
+    .study-unit { color: var(--muted); font-size: 12px; }
 
     .total-box {
       display: flex;
@@ -557,23 +459,10 @@
       background: var(--green-light);
     }
 
-    .total-box span {
-      color: var(--green-dark);
-      font-size: 13px;
-      font-weight: 700;
-    }
+    .total-box span { color: var(--green-dark); font-size: 13px; font-weight: 700; }
+    .total-box strong { color: var(--green-dark); font-size: 22px; }
 
-    .total-box strong {
-      color: var(--green-dark);
-      font-size: 22px;
-    }
-
-    /* 睡眠 */
-    .sleep-options {
-      display: flex;
-      justify-content: space-between;
-      gap: 5px;
-    }
+    .sleep-options { display: flex; justify-content: space-between; gap: 5px; }
 
     .sleep-option {
       flex: 1;
@@ -587,11 +476,7 @@
       font-size: 11px;
     }
 
-    .sleep-option .emoji {
-      display: block;
-      margin-bottom: 5px;
-      font-size: 23px;
-    }
+    .sleep-option .emoji { display: block; margin-bottom: 5px; font-size: 23px; }
 
     .sleep-option.active {
       border: 2px solid var(--green);
@@ -600,12 +485,7 @@
       font-weight: 800;
     }
 
-    /* 写真 */
-    .photo-picker {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
+    .photo-picker { display: flex; align-items: center; gap: 12px; }
 
     .photo-preview {
       display: flex;
@@ -622,11 +502,7 @@
       text-align: center;
     }
 
-    .photo-preview img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+    .photo-preview img { width: 100%; height: 100%; object-fit: cover; }
 
     .upload-btn {
       display: inline-block;
@@ -639,18 +515,9 @@
       cursor: pointer;
     }
 
-    .notice {
-      margin-top: 7px;
-      color: var(--muted);
-      font-size: 10px;
-      line-height: 1.5;
-    }
+    .notice { margin-top: 7px; color: var(--muted); font-size: 10px; line-height: 1.5; }
 
-    .form-buttons {
-      display: flex;
-      gap: 9px;
-      margin-top: 22px;
-    }
+    .form-buttons { display: flex; gap: 9px; margin-top: 22px; }
 
     .form-buttons button {
       flex: 1;
@@ -660,15 +527,8 @@
       font-weight: 800;
     }
 
-    .save-btn {
-      background: var(--green);
-      color: #fff;
-    }
-
-    .cancel-btn {
-      background: var(--bg);
-      color: var(--muted);
-    }
+    .save-btn { background: var(--green); color: #fff; }
+    .cancel-btn { background: var(--bg); color: var(--muted); }
 
     .delete-btn {
       width: 100%;
@@ -681,7 +541,6 @@
       font-size: 13px;
     }
 
-    /* 統計 */
     .period-tabs {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -712,30 +571,10 @@
       margin-bottom: 20px;
     }
 
-    .stat-box {
-      padding: 15px 10px;
-      border-radius: 13px;
-      background: var(--green-light);
-      text-align: center;
-    }
-
-    .stat-label {
-      color: var(--green-dark);
-      font-size: 11px;
-    }
-
-    .stat-value {
-      margin-top: 5px;
-      color: var(--green-dark);
-      font-size: 22px;
-      font-weight: 800;
-    }
-
-    .stats-heading {
-      margin: 20px 0 12px;
-      font-size: 14px;
-      font-weight: 800;
-    }
+    .stat-box { padding: 15px 10px; border-radius: 13px; background: var(--green-light); text-align: center; }
+    .stat-label { color: var(--green-dark); font-size: 11px; }
+    .stat-value { margin-top: 5px; color: var(--green-dark); font-size: 22px; font-weight: 800; }
+    .stats-heading { margin: 20px 0 12px; font-size: 14px; font-weight: 800; }
 
     .bar-row {
       display: grid;
@@ -746,26 +585,10 @@
       font-size: 12px;
     }
 
-    .bar-bg {
-      height: 11px;
-      overflow: hidden;
-      border-radius: 10px;
-      background: #edf1ed;
-    }
+    .bar-bg { height: 11px; overflow: hidden; border-radius: 10px; background: #edf1ed; }
+    .bar-fill { height: 100%; border-radius: 10px; background: var(--green); }
+    .bar-value { color: var(--muted); text-align: right; font-size: 11px; }
 
-    .bar-fill {
-      height: 100%;
-      border-radius: 10px;
-      background: var(--green);
-    }
-
-    .bar-value {
-      color: var(--muted);
-      text-align: right;
-      font-size: 11px;
-    }
-
-    /* 目標 */
     .goal-image {
       display: block;
       width: 100%;
@@ -804,7 +627,6 @@
       font-weight: 800;
     }
 
-    /* 写真拡大 */
     .photo-modal {
       position: fixed;
       z-index: 50;
@@ -816,15 +638,9 @@
       background: rgba(0, 0, 0, .88);
     }
 
-    .photo-modal.show {
-      display: flex;
-    }
+    .photo-modal.show { display: flex; }
 
-    .photo-modal img {
-      max-width: 100%;
-      max-height: 90vh;
-      object-fit: contain;
-    }
+    .photo-modal img { max-width: 100%; max-height: 90vh; object-fit: contain; }
 
     .photo-modal button {
       position: absolute;
@@ -840,44 +656,20 @@
     }
 
     @media (max-width: 390px) {
-      .app {
-        padding-right: 10px;
-        padding-left: 10px;
-      }
-
-      .brand {
-        font-size: 18px;
-      }
-
-      .header-actions {
-        gap: 4px;
-      }
-
-      .header-btn {
-        padding: 7px 8px;
-        font-size: 11px;
-      }
-
-      .study-row {
-        grid-template-columns: minmax(0, 1fr) 95px;
-      }
-
-      .day {
-        min-height: 49px;
-      }
+      .app { padding-right: 10px; padding-left: 10px; }
+      .brand { font-size: 18px; }
+      .header-actions { gap: 4px; }
+      .header-btn { padding: 7px 8px; font-size: 11px; }
+      .study-row { grid-template-columns: minmax(0, 1fr) 95px; }
+      .day { min-height: 49px; }
     }
 
-    /* 統計・目標は画面中央に表示 */
-    #statsOverlay,
-    #goalOverlay,
-    #goalEditOverlay {
+    #statsOverlay, #goalOverlay, #goalEditOverlay {
       align-items: center;
       justify-content: center;
     }
 
-    #statsOverlay .sheet,
-    #goalOverlay .sheet,
-    #goalEditOverlay .sheet {
+    #statsOverlay .sheet, #goalOverlay .sheet, #goalEditOverlay .sheet {
       width: 100%;
       max-width: 500px;
       max-height: 85vh;
@@ -887,12 +679,9 @@
 </head>
 
 <body>
-
   <div class="app">
-
     <header>
       <div class="brand">📚 学習記録</div>
-
       <div class="header-actions">
         <button class="header-btn" id="statsBtn">統計</button>
         <button class="header-btn" id="goalBtn">目標</button>
@@ -910,15 +699,9 @@
       </div>
 
       <div class="week">
-        <span>日</span>
-        <span>月</span>
-        <span>火</span>
-        <span>水</span>
-        <span>木</span>
-        <span>金</span>
-        <span>土</span>
+        <span>日</span><span>月</span><span>火</span><span>水</span>
+        <span>木</span><span>金</span><span>土</span>
       </div>
-
       <div class="days" id="calendarDays"></div>
     </section>
 
@@ -934,25 +717,19 @@
       <div class="quote-text" id="quoteText"></div>
       <div class="quote-author" id="quoteAuthor"></div>
     </div>
-
   </div>
 
-  <button class="fab" id="addBtn">
-    <span>＋</span> 学習を記録
-  </button>
-
+  <button class="fab" id="addBtn"><span>＋</span> 学習を記録</button>
 
   <!-- 学習記録フォーム -->
   <div class="overlay" id="formOverlay">
     <div class="sheet">
-
       <div class="sheet-head">
         <div class="sheet-title" id="formTitle">学習を記録</div>
         <button class="close-btn" data-close="formOverlay">×</button>
       </div>
 
       <form id="recordForm">
-
         <input type="hidden" id="recordId">
 
         <div class="field">
@@ -962,65 +739,42 @@
 
         <div class="field">
           <div class="field-label">今日の学習時間</div>
-
           <div class="study-list">
-
             <div class="study-row">
-              <div class="study-name">
-                TOEIC
-                <span class="study-hint">英語・リスニング・リーディングなど</span>
-              </div>
+              <div class="study-name">TOEIC<span class="study-hint">英語・リスニング・リーディングなど</span></div>
               <div class="study-input-wrap">
                 <input class="study-input" type="number" id="minutes-toeic" min="0" max="1440" step="1" placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
-
             <div class="study-row">
-              <div class="study-name">
-                数学
-                <span class="study-hint">数学の勉強・過去問など</span>
-              </div>
+              <div class="study-name">数学<span class="study-hint">数学の勉強・過去問など</span></div>
               <div class="study-input-wrap">
                 <input class="study-input" type="number" id="minutes-math" min="0" max="1440" step="1" placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
-
             <div class="study-row">
-              <div class="study-name">
-                国語
-                <span class="study-hint">『銀の匙』をじっくり読む</span>
-              </div>
+              <div class="study-name">国語<span class="study-hint">『銀の匙』をじっくり読む</span></div>
               <div class="study-input-wrap">
-                <input class="study-input" type="number" id="minutes-japanese" min="0" max="1440" step="1"
-                  placeholder="0">
+                <input class="study-input" type="number" id="minutes-japanese" min="0" max="1440" step="1" placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
-
             <div class="study-row">
-              <div class="study-name">
-                論文
-                <span class="study-hint">研究・執筆・文献調査など</span>
-              </div>
+              <div class="study-name">論文<span class="study-hint">研究・執筆・文献調査など</span></div>
               <div class="study-input-wrap">
                 <input class="study-input" type="number" id="minutes-paper" min="0" max="1440" step="1" placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
-
             <div class="study-row">
-              <div class="study-name">
-                その他
-                <span class="study-hint">ストレッチなど</span>
-              </div>
+              <div class="study-name">その他<span class="study-hint">ストレッチなど</span></div>
               <div class="study-input-wrap">
                 <input class="study-input" type="number" id="minutes-other" min="0" max="1440" step="1" placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
-
           </div>
 
           <div class="total-box">
@@ -1032,50 +786,23 @@
         <div class="field">
           <div class="field-label">睡眠の質</div>
           <div class="sleep-options" id="sleepOptions">
-
-            <button type="button" class="sleep-option" data-sleep="1">
-              <span class="emoji">😫</span>悪い
-            </button>
-
-            <button type="button" class="sleep-option" data-sleep="2">
-              <span class="emoji">😕</span>いまいち
-            </button>
-
-            <button type="button" class="sleep-option" data-sleep="3">
-              <span class="emoji">😐</span>普通
-            </button>
-
-            <button type="button" class="sleep-option" data-sleep="4">
-              <span class="emoji">🙂</span>良い
-            </button>
-
-            <button type="button" class="sleep-option" data-sleep="5">
-              <span class="emoji">😄</span>最高
-            </button>
-
+            <button type="button" class="sleep-option" data-sleep="1"><span class="emoji">😫</span>悪い</button>
+            <button type="button" class="sleep-option" data-sleep="2"><span class="emoji">😕</span>いまいち</button>
+            <button type="button" class="sleep-option" data-sleep="3"><span class="emoji">😐</span>普通</button>
+            <button type="button" class="sleep-option" data-sleep="4"><span class="emoji">🙂</span>良い</button>
+            <button type="button" class="sleep-option" data-sleep="5"><span class="emoji">😄</span>最高</button>
           </div>
         </div>
 
         <div class="field">
           <div class="field-label">今日の一枚</div>
-
           <div class="photo-picker">
-            <div class="photo-preview" id="photoPreview">
-              📷<br>写真
-            </div>
-
+            <div class="photo-preview" id="photoPreview">📷<br>写真</div>
             <div>
               <label class="upload-btn" for="photoInput">写真を選ぶ</label>
               <input id="photoInput" type="file" accept="image/*" hidden>
-
-              <div class="notice">
-                今日の一枚を記録しよう。<br>
-                写真はこのブラウザ内に保存されます。
-              </div>
-
-              <button type="button" class="small-btn" id="removePhotoBtn" style="margin-top:7px;display:none;">
-                写真を削除
-              </button>
+              <div class="notice">今日の一枚を記録しよう。<br>写真はGoogle Driveに保存されます。</div>
+              <button type="button" class="small-btn" id="removePhotoBtn" style="margin-top:7px;display:none;">写真を削除</button>
             </div>
           </div>
         </div>
@@ -1086,139 +813,86 @@
         </div>
 
         <div class="form-buttons">
-          <button type="button" class="cancel-btn" data-close="formOverlay">
-            キャンセル
-          </button>
+          <button type="button" class="cancel-btn" data-close="formOverlay">キャンセル</button>
           <button type="submit" class="save-btn">保存する</button>
         </div>
 
-        <button type="button" class="delete-btn" id="deleteRecordBtn" style="display:none;">
-          この記録を削除
-        </button>
-
+        <button type="button" class="delete-btn" id="deleteRecordBtn" style="display:none;">この記録を削除</button>
       </form>
     </div>
   </div>
 
-
   <!-- 統計モーダル -->
   <div class="overlay" id="statsOverlay">
     <div class="sheet">
-
       <div class="sheet-head">
         <div class="sheet-title">📊 学習統計</div>
         <button class="close-btn" data-close="statsOverlay">×</button>
       </div>
-
       <div class="period-tabs" id="periodTabs">
         <button class="period-tab active" data-period="week">今週</button>
         <button class="period-tab" data-period="month">今月</button>
         <button class="period-tab" data-period="year">今年</button>
         <button class="period-tab" data-period="all">全期間</button>
       </div>
-
       <div class="stats-summary">
-        <div class="stat-box">
-          <div class="stat-label">総学習時間</div>
-          <div class="stat-value" id="statTotal">0時間</div>
-        </div>
-
-        <div class="stat-box">
-          <div class="stat-label">学習した日数</div>
-          <div class="stat-value" id="statDays">0日</div>
-        </div>
-
-        <div class="stat-box">
-          <div class="stat-label">1日平均</div>
-          <div class="stat-value" id="statAverage">0分</div>
-        </div>
-
-        <div class="stat-box">
-          <div class="stat-label">睡眠の質平均</div>
-          <div class="stat-value" id="statSleep">－</div>
-        </div>
+        <div class="stat-box"><div class="stat-label">総学習時間</div><div class="stat-value" id="statTotal">0時間</div></div>
+        <div class="stat-box"><div class="stat-label">学習した日数</div><div class="stat-value" id="statDays">0日</div></div>
+        <div class="stat-box"><div class="stat-label">1日平均</div><div class="stat-value" id="statAverage">0分</div></div>
+        <div class="stat-box"><div class="stat-label">睡眠の質平均</div><div class="stat-value" id="statSleep">－</div></div>
       </div>
-
       <div class="stats-heading">科目別の学習時間</div>
       <div id="categoryBars"></div>
-
     </div>
   </div>
-
 
   <!-- 目標モーダル -->
   <div class="overlay" id="goalOverlay">
     <div class="sheet">
-
       <div class="sheet-head">
         <div class="sheet-title">🎯 目標</div>
         <button class="close-btn" data-close="goalOverlay">×</button>
       </div>
-
       <div id="goalDisplay"></div>
-
-      <button class="goal-edit-btn" id="editGoalBtn">
-        目標を編集する
-      </button>
-
+      <button class="goal-edit-btn" id="editGoalBtn">目標を編集する</button>
     </div>
   </div>
-
 
   <!-- 目標編集モーダル -->
   <div class="overlay" id="goalEditOverlay">
     <div class="sheet">
-
       <div class="sheet-head">
         <div class="sheet-title">目標を編集</div>
         <button class="close-btn" data-close="goalEditOverlay">×</button>
       </div>
-
       <div class="field">
         <label for="goalTextInput">目標・将来の姿</label>
         <textarea id="goalTextInput" placeholder="達成したい目標を書いてみよう"></textarea>
       </div>
-
       <div class="field">
         <div class="field-label">目標の画像</div>
-
         <div class="photo-picker">
-          <div class="photo-preview" id="goalPhotoPreview">
-            🖼️<br>画像
-          </div>
-
+          <div class="photo-preview" id="goalPhotoPreview">🖼️<br>画像</div>
           <div>
             <label class="upload-btn" for="goalPhotoInput">画像を選ぶ</label>
             <input type="file" id="goalPhotoInput" accept="image/*" hidden>
-
             <div class="notice">目標をイメージできる写真や画像を選ぼう。</div>
-
-            <button type="button" class="small-btn" id="removeGoalPhotoBtn" style="margin-top:7px;">
-              画像を削除
-            </button>
+            <button type="button" class="small-btn" id="removeGoalPhotoBtn" style="margin-top:7px;">画像を削除</button>
           </div>
         </div>
       </div>
-
       <div class="form-buttons">
-        <button class="cancel-btn" type="button" data-close="goalEditOverlay">
-          キャンセル
-        </button>
-        <button class="save-btn" type="button" id="saveGoalBtn">
-          保存する
-        </button>
+        <button class="cancel-btn" type="button" data-close="goalEditOverlay">キャンセル</button>
+        <button class="save-btn" type="button" id="saveGoalBtn">保存する</button>
       </div>
-
     </div>
   </div>
-
 
   <!-- 写真拡大 -->
   <div class="photo-modal" id="photoModal">
     <button id="closePhotoModal">×</button>
     <img id="largePhoto" src="" alt="写真">
   </div>
-
 
   <script>
     /* =========================================
@@ -1227,6 +901,151 @@
 
     const STORAGE_KEY = "studyRecords";
     const GOAL_KEY = "studyGoal";
+
+    const API_URL = "https://script.google.com/macros/s/AKfycbw0pXHKi5qEPHOzQ3CcU0FylcHfsicSAMe1kAibYSMvCzIP486YPTkHgImUK8fg5BBKgQ/exec";
+
+    // 既存のGET通信（JSONP）
+    function callApi(action, payload = {}, extra = {}) {
+      return new Promise((resolve, reject) => {
+        const callbackName = "gasCallback_" +
+          Date.now() + "_" + Math.random().toString(36).slice(2);
+
+        const params = new URLSearchParams({
+          action,
+          callback: callbackName,
+          ...extra
+        });
+
+        if (Object.keys(payload).length > 0) {
+          params.set("payload", JSON.stringify(payload));
+        }
+
+        const script = document.createElement("script");
+        const timeout = setTimeout(() => {
+          cleanup();
+          reject(new Error("APIの通信がタイムアウトしました"));
+        }, 15000);
+
+        function cleanup() {
+          clearTimeout(timeout);
+          delete window[callbackName];
+          script.remove();
+        }
+
+        window[callbackName] = result => {
+          cleanup();
+
+          if (result.success === false) {
+            reject(new Error(result.error || "APIエラー"));
+            return;
+          }
+
+          if (result.data && result.data.success === false) {
+            reject(new Error(result.data.error || "APIエラー"));
+            return;
+          }
+
+          resolve(result);
+        };
+
+        script.onerror = () => {
+          cleanup();
+          reject(new Error("GASとの通信に失敗しました"));
+        };
+
+        script.src = API_URL + "?" + params.toString();
+        document.body.appendChild(script);
+      });
+    }
+
+    // 写真用POST通信（うんち日記と同じ方式）
+    async function apiRequest(action, data = {}) {
+      const response = await fetch(API_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "text/plain;charset=utf-8"
+        },
+        body: JSON.stringify({
+          action,
+          ...data
+        })
+      });
+
+      const result = await response.json();
+
+      if (!result.success) {
+        throw new Error(result.error || "APIエラー");
+      }
+
+      return result.result;
+    }
+
+    const categoryMap = {
+      "TOEIC": "toeic",
+      "数学": "math",
+      "国語": "japanese",
+      "論文": "paper",
+      "その他": "other"
+    };
+
+    function normalizeApiRecord(record) {
+      const localRecord = loadRecords().find(
+        item => item.date === record.date
+      );
+
+      return {
+        id: record.date,
+        date: record.date,
+        items: (record.items || []).map(item => ({
+          category: categoryMap[item.category] || item.category,
+          minutes: Number(item.minutes) || 0
+        })),
+        sleep: record.sleep || null,
+        photo: localRecord ? localRecord.photo : "",
+        photoId: record.photoId || "",
+        comment: record.comment || "",
+        createdAt: record.updatedAt || Date.now()
+      };
+    }
+
+    // GASから記録と写真を取得
+    async function loadRecordsFromApi() {
+      try {
+        const result = await callApi("getRecords");
+        const remoteRecords = (result.records || []).map(normalizeApiRecord);
+
+        if (remoteRecords.length > 0) {
+          records = remoteRecords;
+        }
+
+        // Driveに保存されている写真を読み込む
+        await Promise.all(records.map(async record => {
+          if (!record.photoId) return;
+
+          try {
+            const photoResult = await apiRequest("getPhoto", {
+              photoId: record.photoId
+            });
+
+            if (photoResult && photoResult.dataUrl) {
+              record.photo = photoResult.dataUrl;
+            }
+          } catch (error) {
+            console.error("写真取得エラー:", error);
+          }
+        }));
+
+        saveRecords();
+        renderCalendar();
+        renderList();
+
+        console.log("GASから学習記録を取得しました", records);
+
+      } catch (error) {
+        console.error("学習記録の取得に失敗しました", error);
+        alert("学習記録を読み込めませんでした。\n" + error.message);
+      }
+    }
 
     const categories = [
       { id: "toeic", name: "TOEIC" },
@@ -1245,39 +1064,17 @@
     };
 
     const quotes = [
-      {
-        text: "孤独は人を聡明にする。それに耐えられる人でないと偉業は達成できない。",
-        author: "美輪明宏"
-      },
-      {
-        text: "人は時に健気に生きているだけで誰かを救っていることがある。",
-        author: "東野圭吾"
-      },
-      {
-        text: "上手くいっている時ほど、謙虚な気持ちを忘れずに",
-        author: "-"
-      },
-      {
-        text: "努力は夢中に勝てない。",
-        author: "-"
-      },
-      {
-        text: "感謝の気持ちを忘れずに。",
-        author: "-"
-      },
-      {
-        text: "継続は力なり。",
-        author: "ことわざ"
-      },
-      {
-        text: "Appleが電話を再発明する。",
-        author: "スティーブ・ジョブズ"
-      }
+      { text: "孤独は人を聡明にする。それに耐えられる人でないと偉業は達成できない。", author: "美輪明宏" },
+      { text: "人は時に健気に生きているだけで誰かを救っていることがある。", author: "東野圭吾" },
+      { text: "上手くいっている時ほど、謙虚な気持ちを忘れずに", author: "-" },
+      { text: "努力は夢中に勝てない。", author: "-" },
+      { text: "感謝の気持ちを忘れずに。", author: "-" },
+      { text: "継続は力なり。", author: "ことわざ" },
+      { text: "Appleが電話を再発明する。", author: "スティーブ・ジョブズ" }
     ];
 
     let records = loadRecords();
     let selectedDate = dateString(new Date());
-
     let currentMonth = new Date();
     currentMonth.setDate(1);
 
@@ -1286,10 +1083,7 @@
     let currentGoalPhoto = "";
     let statsPeriod = "week";
 
-
-    /* =========================================
-       日付関連
-    ========================================= */
+    /* 日付関連 */
 
     function dateString(date) {
       const y = date.getFullYear();
@@ -1311,30 +1105,21 @@
     function formatMinutes(minutes) {
       const h = Math.floor(minutes / 60);
       const m = minutes % 60;
-
       if (h > 0 && m > 0) return `${h}時間${m}分`;
       if (h > 0) return `${h}時間`;
       return `${m}分`;
     }
 
-
-    /* =========================================
-       データ読み込み・保存
-    ========================================= */
+    /* データ読み込み・保存 */
 
     function loadRecords() {
       try {
         const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-
         if (!Array.isArray(raw)) return [];
 
-        // 旧形式（1科目＝1レコード）も新形式へ読み替える
         const normalized = raw.map(record => {
           if (Array.isArray(record.items)) {
-            return {
-              ...record,
-              items: record.items
-            };
+            return { ...record, items: record.items };
           }
 
           return {
@@ -1346,12 +1131,12 @@
             }] : [],
             sleep: record.sleep || null,
             photo: record.photo || "",
+            photoId: record.photoId || "",
             comment: record.comment || "",
             createdAt: record.createdAt || Date.now()
           };
         });
 
-        // 同じ日付の旧レコードをまとめる
         const grouped = {};
 
         normalized.forEach(record => {
@@ -1364,6 +1149,7 @@
               items: [],
               sleep: record.sleep || null,
               photo: record.photo || "",
+              photoId: record.photoId || "",
               comment: record.comment || "",
               createdAt: record.createdAt || Date.now()
             };
@@ -1373,10 +1159,12 @@
 
           if (record.sleep) grouped[record.date].sleep = record.sleep;
           if (record.photo) grouped[record.date].photo = record.photo;
+          if (record.photoId) grouped[record.date].photoId = record.photoId;
           if (record.comment) grouped[record.date].comment = record.comment;
         });
 
         return Object.values(grouped);
+
       } catch (error) {
         console.error("記録の読み込みに失敗しました", error);
         return [];
@@ -1387,8 +1175,8 @@
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(records));
       } catch (error) {
-        alert("保存できませんでした。写真の容量が大きすぎる可能性があります。");
         console.error(error);
+        alert("保存できませんでした。");
       }
     }
 
@@ -1407,10 +1195,7 @@
       return records.find(record => record.date === date);
     }
 
-
-    /* =========================================
-       カレンダー
-    ========================================= */
+    /* カレンダー */
 
     function renderCalendar() {
       const year = currentMonth.getFullYear();
@@ -1422,7 +1207,6 @@
       const firstDay = new Date(year, month, 1);
       const startDay = firstDay.getDay();
       const lastDate = new Date(year, month + 1, 0).getDate();
-
       const prevLastDate = new Date(year, month, 0).getDate();
 
       const container = document.getElementById("calendarDays");
@@ -1500,18 +1284,13 @@
       renderList();
     });
 
-
-    /* =========================================
-       日別記録表示
-    ========================================= */
+    /* 日別記録表示 */
 
     function renderList() {
       const container = document.getElementById("recordList");
       const record = getRecord(selectedDate);
 
-      document.getElementById("listTitle").textContent =
-        formatDate(selectedDate);
-
+      document.getElementById("listTitle").textContent = formatDate(selectedDate);
       container.innerHTML = "";
 
       if (!record) {
@@ -1521,15 +1300,12 @@
             今日の学習を記録してみましょう！
           </div>
         `;
-
         document.getElementById("listSub").textContent = "";
         return;
       }
 
       const total = getTotal(record);
-
-      document.getElementById("listSub").textContent =
-        `合計 ${formatMinutes(total)}`;
+      document.getElementById("listSub").textContent = `合計 ${formatMinutes(total)}`;
 
       const card = document.createElement("div");
       card.className = "record-card";
@@ -1603,14 +1379,10 @@
 
       actions.appendChild(editButton);
       card.appendChild(actions);
-
       container.appendChild(card);
     }
 
-
-    /* =========================================
-       フォームの開閉
-    ========================================= */
+    /* フォームの開閉 */
 
     function openOverlay(id) {
       document.getElementById(id).classList.add("show");
@@ -1621,22 +1393,16 @@
     }
 
     document.querySelectorAll("[data-close]").forEach(button => {
-      button.addEventListener("click", () => {
-        closeOverlay(button.dataset.close);
-      });
+      button.addEventListener("click", () => closeOverlay(button.dataset.close));
     });
 
     document.querySelectorAll(".overlay").forEach(overlay => {
       overlay.addEventListener("click", event => {
-        if (event.target === overlay) {
-          overlay.classList.remove("show");
-        }
+        if (event.target === overlay) overlay.classList.remove("show");
       });
     });
 
-    document.getElementById("addBtn").addEventListener("click", () => {
-      openForm();
-    });
+    document.getElementById("addBtn").addEventListener("click", () => openForm());
 
     function resetForm() {
       document.getElementById("recordForm").reset();
@@ -1675,9 +1441,7 @@
         selectedSleep = record.sleep || null;
         currentPhoto = record.photo || "";
 
-        document.getElementById("recordComment").value =
-          record.comment || "";
-
+        document.getElementById("recordComment").value = record.comment || "";
         document.getElementById("formTitle").textContent = "記録を編集";
         document.getElementById("deleteRecordBtn").style.display = "block";
       }
@@ -1685,42 +1449,31 @@
       updateSleepButtons();
       updateTotal();
       updatePhotoPreview();
-
       openOverlay("formOverlay");
     }
 
-
-    /* =========================================
-       学習時間の合計
-    ========================================= */
+    /* 学習時間の合計 */
 
     function updateTotal() {
       let total = 0;
 
       categories.forEach(category => {
         const input = document.getElementById(`minutes-${category.id}`);
-        const value = Math.max(0, Number(input.value) || 0);
-        total += value;
+        total += Math.max(0, Number(input.value) || 0);
       });
 
-      document.getElementById("totalMinutes").textContent =
-        formatMinutes(total);
+      document.getElementById("totalMinutes").textContent = formatMinutes(total);
     }
 
     categories.forEach(category => {
-      document.getElementById(`minutes-${category.id}`)
-        .addEventListener("input", updateTotal);
+      document.getElementById(`minutes-${category.id}`).addEventListener("input", updateTotal);
     });
 
-
-    /* =========================================
-       睡眠の質
-    ========================================= */
+    /* 睡眠の質 */
 
     document.querySelectorAll(".sleep-option").forEach(button => {
       button.addEventListener("click", () => {
         const value = Number(button.dataset.sleep);
-
         selectedSleep = selectedSleep === value ? null : value;
         updateSleepButtons();
       });
@@ -1730,16 +1483,12 @@
       document.querySelectorAll(".sleep-option").forEach(button => {
         button.classList.toggle(
           "active",
-          Number(button.dataset.sleep) === Number(selectedSleep)
-          && selectedSleep !== null
+          Number(button.dataset.sleep) === Number(selectedSleep) && selectedSleep !== null
         );
       });
     }
 
-
-    /* =========================================
-       写真
-    ========================================= */
+    /* 写真 */
 
     document.getElementById("photoInput").addEventListener("change", event => {
       const file = event.target.files[0];
@@ -1757,10 +1506,7 @@
         updatePhotoPreview();
       };
 
-      reader.onerror = () => {
-        alert("写真を読み込めませんでした。");
-      };
-
+      reader.onerror = () => alert("写真を読み込めませんでした。");
       reader.readAsDataURL(file);
     });
 
@@ -1787,116 +1533,218 @@
       updatePhotoPreview();
     });
 
+    /* 記録の保存 */
 
-    /* =========================================
-       記録の保存
-    ========================================= */
-
-    document.getElementById("recordForm").addEventListener("submit", event => {
+    document.getElementById("recordForm").addEventListener("submit", async event => {
       event.preventDefault();
 
-      const date = document.getElementById("recordDate").value;
+      const saveButton = event.submitter;
+      if (saveButton) saveButton.disabled = true;
 
-      if (!date) {
-        alert("日付を入力してください。");
-        return;
-      }
+      try {
+        const date = document.getElementById("recordDate").value;
 
-      const items = [];
-
-      categories.forEach(category => {
-        const input = document.getElementById(`minutes-${category.id}`);
-        const minutes = Number(input.value) || 0;
-
-        if (minutes < 0 || minutes > 1440) {
-          alert(`${category.name}の時間は0〜1440分で入力してください。`);
+        if (!date) {
+          alert("日付を入力してください。");
           return;
         }
 
-        if (minutes > 0) {
-          items.push({
-            category: category.id,
-            minutes: Math.floor(minutes)
-          });
-        }
-      });
+        const items = [];
+        let invalidMinutes = false;
 
-      const total = items.reduce((sum, item) => sum + item.minutes, 0);
+        categories.forEach(category => {
+          const input = document.getElementById(`minutes-${category.id}`);
+          const minutes = Number(input.value) || 0;
 
-      if (total === 0 && !selectedSleep && !currentPhoto &&
-        !document.getElementById("recordComment").value.trim()) {
-        alert("学習時間や睡眠、写真、所感のいずれかを入力してください。");
-        return;
-      }
-
-      const id = document.getElementById("recordId").value;
-
-      const newRecord = {
-        id: id || createId(),
-        date,
-        items,
-        sleep: selectedSleep,
-        photo: currentPhoto,
-        comment: document.getElementById("recordComment").value.trim(),
-        createdAt: Date.now()
-      };
-
-      if (id) {
-        const index = records.findIndex(record => record.id === id);
-        if (index !== -1) records[index] = newRecord;
-      } else {
-        // 同じ日付の記録があれば上書き確認
-        const sameDate = records.find(record => record.date === date);
-
-        if (sameDate) {
-          if (!confirm("この日付には既に記録があります。上書きしますか？")) {
+          if (minutes < 0 || minutes > 1440) {
+            alert(`${category.name}の時間は0〜1440分で入力してください。`);
+            invalidMinutes = true;
             return;
           }
 
-          newRecord.id = sameDate.id;
-          records = records.filter(record => record.date !== date);
+          if (minutes > 0) {
+            items.push({
+              category: category.id,
+              minutes: Math.floor(minutes)
+            });
+          }
+        });
+
+        if (invalidMinutes) return;
+
+        const total = items.reduce((sum, item) => sum + item.minutes, 0);
+        const comment = document.getElementById("recordComment").value.trim();
+
+        if (total === 0 && !selectedSleep && !currentPhoto && !comment) {
+          alert("学習時間や睡眠、写真、所感のいずれかを入力してください。");
+          return;
         }
 
+        const id = document.getElementById("recordId").value;
+
+        const oldRecord = id
+          ? records.find(record => record.id === id)
+          : null;
+
+        const sameDate = records.find(record => record.date === date);
+
+        if (!id && sameDate) {
+          if (!confirm("この日付には既に記録があります。上書きしますか？")) return;
+        }
+
+        const newRecord = {
+          id: oldRecord ? oldRecord.id : (sameDate ? sameDate.id : date),
+          date,
+          items,
+          sleep: selectedSleep,
+          photo: currentPhoto,
+          photoId: oldRecord ? (oldRecord.photoId || "") : "",
+          comment,
+          createdAt: oldRecord ? oldRecord.createdAt : Date.now()
+        };
+
+        const apiCategoryMap = {
+          toeic: "TOEIC",
+          math: "数学",
+          japanese: "国語",
+          paper: "論文",
+          other: "その他"
+        };
+
+        let photoId = oldRecord ? (oldRecord.photoId || "") : "";
+        let oldPhotoId = "";
+
+        // 写真を削除した場合
+        if (oldRecord?.photoId && !currentPhoto) {
+          oldPhotoId = oldRecord.photoId;
+          photoId = "";
+        }
+
+        // 新しい写真を選択した場合はDriveへアップロード
+        if (currentPhoto && currentPhoto !== oldRecord?.photo) {
+          const uploadResult = await apiRequest("uploadPhoto", {
+            dataUrl: currentPhoto,
+            fileName: `study_${date}_${Date.now()}.jpg`
+          });
+
+          if (!uploadResult || !uploadResult.photoId) {
+            throw new Error("写真のアップロードに失敗しました。");
+          }
+
+          oldPhotoId = oldRecord?.photoId || "";
+          photoId = uploadResult.photoId;
+        }
+
+        newRecord.photoId = photoId;
+
+        const apiRecord = {
+          date: newRecord.date,
+          items: newRecord.items.map(item => ({
+            category: apiCategoryMap[item.category],
+            minutes: item.minutes
+          })),
+          sleep: newRecord.sleep,
+          comment: newRecord.comment,
+          photoId
+        };
+
+        console.log("GAS送信データ:", apiRecord);
+
+        // GASへ記録を保存
+        const result = await callApi("saveRecord", apiRecord);
+
+        if (!result || result.success !== true) {
+          throw new Error(result?.error || "GASへの保存に失敗しました");
+        }
+
+        // 日付を変更して編集した場合は、古い日付の記録を削除
+        if (oldRecord && oldRecord.date !== date) {
+          await callApi("deleteRecord", {}, { date: oldRecord.date });
+        }
+
+        // 保存が成功してから、不要になった古い写真を削除
+        if (oldPhotoId) {
+          try {
+            await apiRequest("deletePhoto", { photoId: oldPhotoId });
+          } catch (error) {
+            console.error("古い写真の削除に失敗しました:", error);
+          }
+        }
+
+        records = records.filter(record =>
+          record.date !== date && record.id !== id
+        );
+
         records.push(newRecord);
+        saveRecords();
+
+        selectedDate = date;
+        const parsed = parseDate(date);
+        currentMonth = new Date(parsed.getFullYear(), parsed.getMonth(), 1);
+
+        closeOverlay("formOverlay");
+        renderCalendar();
+        renderList();
+
+        alert("学習記録を保存しました！");
+
+      } catch (error) {
+        console.error("保存に失敗しました", error);
+        alert("学習記録を保存できませんでした。\n" + error.message);
+
+      } finally {
+        if (saveButton) saveButton.disabled = false;
       }
-
-      saveRecords();
-
-      selectedDate = date;
-      currentMonth = new Date(
-        parseDate(date).getFullYear(),
-        parseDate(date).getMonth(),
-        1
-      );
-
-      closeOverlay("formOverlay");
-      renderCalendar();
-      renderList();
     });
 
+    /* 記録の削除 */
 
-    /* =========================================
-       記録の削除
-    ========================================= */
-
-    document.getElementById("deleteRecordBtn").addEventListener("click", () => {
+    document.getElementById("deleteRecordBtn").addEventListener("click", async () => {
       const id = document.getElementById("recordId").value;
       if (!id) return;
 
       if (!confirm("この記録を削除しますか？")) return;
 
-      records = records.filter(record => record.id !== id);
+      const record = records.find(item => item.id === id);
+      if (!record) return;
 
-      saveRecords();
-      closeOverlay("formOverlay");
-      renderCalendar();
-      renderList();
+      const deleteButton = document.getElementById("deleteRecordBtn");
+      deleteButton.disabled = true;
+
+      try {
+        // 先にスプレッドシートの記録を削除
+        await callApi("deleteRecord", {}, { date: record.date });
+
+        // Driveに写真があれば削除
+        if (record.photoId) {
+          try {
+            await apiRequest("deletePhoto", {
+              photoId: record.photoId
+            });
+          } catch (error) {
+            console.error("写真削除エラー:", error);
+          }
+        }
+
+        records = records.filter(item => item.id !== id);
+        saveRecords();
+
+        closeOverlay("formOverlay");
+        renderCalendar();
+        renderList();
+
+        alert("記録を削除しました。");
+
+      } catch (error) {
+        console.error("削除エラー:", error);
+        alert("削除できませんでした。\n" + error.message);
+
+      } finally {
+        deleteButton.disabled = false;
+      }
     });
 
-
-    /* =========================================
-       統計
-    ========================================= */
+    /* 統計 */
 
     document.getElementById("statsBtn").addEventListener("click", () => {
       renderStats();
@@ -1960,30 +1808,21 @@
       ).length;
 
       const average = studyDays ? Math.round(total / studyDays) : 0;
-
       const sleepRecords = targetRecords.filter(record => record.sleep);
+
       const sleepAverage = sleepRecords.length
         ? (sleepRecords.reduce((sum, record) => sum + Number(record.sleep), 0)
           / sleepRecords.length).toFixed(1)
         : "－";
 
-      document.getElementById("statTotal").textContent =
-        formatMinutes(total);
-
-      document.getElementById("statDays").textContent =
-        `${studyDays}日`;
-
-      document.getElementById("statAverage").textContent =
-        formatMinutes(average);
-
+      document.getElementById("statTotal").textContent = formatMinutes(total);
+      document.getElementById("statDays").textContent = `${studyDays}日`;
+      document.getElementById("statAverage").textContent = formatMinutes(average);
       document.getElementById("statSleep").textContent =
         sleepAverage === "－" ? "－" : `${sleepAverage} / 5`;
 
       const sums = {};
-
-      categories.forEach(category => {
-        sums[category.id] = 0;
-      });
+      categories.forEach(category => sums[category.id] = 0);
 
       targetRecords.forEach(record => {
         record.items.forEach(item => {
@@ -1995,7 +1834,6 @@
 
       const max = Math.max(...Object.values(sums), 1);
       const container = document.getElementById("categoryBars");
-
       container.innerHTML = "";
 
       categories.forEach(category => {
@@ -2014,7 +1852,6 @@
         const fill = document.createElement("div");
         fill.className = "bar-fill";
         fill.style.width = `${percent}%`;
-
         bg.appendChild(fill);
 
         const label = document.createElement("div");
@@ -2026,10 +1863,7 @@
       });
     }
 
-
-    /* =========================================
-       目標
-    ========================================= */
+    /* 目標 */
 
     function loadGoal() {
       try {
@@ -2071,8 +1905,7 @@
       if (!goal.photo && !goal.text) {
         const empty = document.createElement("div");
         empty.className = "goal-empty";
-        empty.textContent =
-          "目標を設定してみましょう。目指す未来をいつでも確認できます。";
+        empty.textContent = "目標を設定してみましょう。目指す未来をいつでも確認できます。";
         container.appendChild(empty);
       }
     }
@@ -2081,7 +1914,6 @@
       document.getElementById("goalTextInput").value = goal.text || "";
       currentGoalPhoto = goal.photo || "";
       updateGoalPhotoPreview();
-
       closeOverlay("goalOverlay");
       openOverlay("goalEditOverlay");
     });
@@ -2102,10 +1934,7 @@
         updateGoalPhotoPreview();
       };
 
-      reader.onerror = () => {
-        alert("画像を読み込めませんでした。");
-      };
-
+      reader.onerror = () => alert("画像を読み込めませんでした。");
       reader.readAsDataURL(file);
     });
 
@@ -2147,25 +1976,15 @@
       openOverlay("goalOverlay");
     });
 
-
-    /* =========================================
-       格言
-    ========================================= */
+    /* 格言 */
 
     function renderQuote() {
       const quote = quotes[Math.floor(Math.random() * quotes.length)];
-
-      document.getElementById("quoteText").textContent =
-        `「${quote.text}」`;
-
-      document.getElementById("quoteAuthor").textContent =
-        `— ${quote.author}`;
+      document.getElementById("quoteText").textContent = `「${quote.text}」`;
+      document.getElementById("quoteAuthor").textContent = `— ${quote.author}`;
     }
 
-
-    /* =========================================
-       写真拡大モーダル
-    ========================================= */
+    /* 写真拡大モーダル */
 
     document.getElementById("closePhotoModal").addEventListener("click", () => {
       document.getElementById("photoModal").classList.remove("show");
@@ -2177,21 +1996,16 @@
       }
     });
 
+    /* 初期表示 */
 
-    /* =========================================
-       初期表示
-    ========================================= */
-
-    function init() {
+    async function init() {
       renderCalendar();
       renderList();
       renderQuote();
+      await loadRecordsFromApi();
     }
 
     init();
-
   </script>
-
 </body>
-
 </html>
