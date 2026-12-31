@@ -31,9 +31,12 @@
       --shadow: 0 4px 18px rgba(40, 75, 50, .07);
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
-    html, body {
+    html,
+    body {
       margin: 0;
       width: 100%;
       max-width: 100%;
@@ -45,8 +48,16 @@
       color: var(--text);
     }
 
-    button, input, textarea, select { font: inherit; }
-    button { cursor: pointer; }
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
 
     .app {
       width: 100%;
@@ -95,13 +106,17 @@
       color: #fff;
     }
 
-    .calendar-card, .record-card, .quote-card {
+    .calendar-card,
+    .record-card,
+    .quote-card {
       background: var(--card);
       border-radius: 18px;
       box-shadow: var(--shadow);
     }
 
-    .calendar-card { padding: 17px 14px 14px; }
+    .calendar-card {
+      padding: 17px 14px 14px;
+    }
 
     .month-head {
       display: flex;
@@ -110,8 +125,15 @@
       margin-bottom: 16px;
     }
 
-    .month-title { font-size: 18px; font-weight: 800; }
-    .month-nav { display: flex; gap: 8px; }
+    .month-title {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .month-nav {
+      display: flex;
+      gap: 8px;
+    }
 
     .month-nav button {
       width: 34px;
@@ -123,7 +145,8 @@
       font-size: 18px;
     }
 
-    .week, .days {
+    .week,
+    .days {
       display: grid;
       grid-template-columns: repeat(7, minmax(0, 1fr));
       text-align: center;
@@ -136,8 +159,13 @@
       font-weight: 700;
     }
 
-    .week span:first-child { color: #d77a7a; }
-    .week span:last-child { color: #7193c7; }
+    .week span:first-child {
+      color: #d77a7a;
+    }
+
+    .week span:last-child {
+      color: #7193c7;
+    }
 
     .day {
       position: relative;
@@ -175,10 +203,21 @@
       font-weight: 800;
     }
 
-    .day.other-month { color: #c5cec8; }
-    .day.sunday { color: #d77a7a; }
-    .day.saturday { color: #7193c7; }
-    .day.selected { color: var(--text); }
+    .day.other-month {
+      color: #c5cec8;
+    }
+
+    .day.sunday {
+      color: #d77a7a;
+    }
+
+    .day.saturday {
+      color: #7193c7;
+    }
+
+    .day.selected {
+      color: var(--text);
+    }
 
     .day .dot {
       width: 5px;
@@ -195,8 +234,15 @@
       margin: 23px 2px 12px;
     }
 
-    .section-title { font-size: 16px; font-weight: 800; }
-    .section-sub { color: var(--muted); font-size: 12px; }
+    .section-title {
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 12px;
+    }
 
     .record-list {
       display: flex;
@@ -204,7 +250,9 @@
       gap: 11px;
     }
 
-    .record-card { padding: 16px; }
+    .record-card {
+      padding: 16px;
+    }
 
     .record-total {
       display: flex;
@@ -220,7 +268,10 @@
       font-size: 20px;
     }
 
-    .record-total span { color: var(--muted); font-size: 12px; }
+    .record-total span {
+      color: var(--muted);
+      font-size: 12px;
+    }
 
     .record-subjects {
       display: flex;
@@ -303,8 +354,17 @@
       letter-spacing: .08em;
     }
 
-    .quote-text { font-size: 14px; line-height: 1.8; font-weight: 700; }
-    .quote-author { margin-top: 7px; color: var(--muted); font-size: 11px; }
+    .quote-text {
+      font-size: 14px;
+      line-height: 1.8;
+      font-weight: 700;
+    }
+
+    .quote-author {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 11px;
+    }
 
     .fab {
       position: fixed;
@@ -324,7 +384,10 @@
       box-shadow: 0 5px 18px rgba(45, 105, 65, .25);
     }
 
-    .fab span { font-size: 20px; line-height: 1; }
+    .fab span {
+      font-size: 20px;
+      line-height: 1;
+    }
 
     .overlay {
       position: fixed;
@@ -337,7 +400,9 @@
       background: rgba(20, 35, 25, .42);
     }
 
-    .overlay.show { display: flex; }
+    .overlay.show {
+      display: flex;
+    }
 
     .sheet {
       width: 100%;
@@ -359,7 +424,10 @@
       margin-bottom: 18px;
     }
 
-    .sheet-title { font-size: 18px; font-weight: 800; }
+    .sheet-title {
+      font-size: 18px;
+      font-weight: 800;
+    }
 
     .close-btn {
       width: 32px;
@@ -371,9 +439,14 @@
       font-size: 20px;
     }
 
-    .field { width: 100%; min-width: 0; margin: 15px 0; }
+    .field {
+      width: 100%;
+      min-width: 0;
+      margin: 15px 0;
+    }
 
-    .field label, .field-label {
+    .field label,
+    .field-label {
       display: block;
       margin-bottom: 8px;
       color: var(--text);
@@ -409,9 +482,17 @@
       appearance: none;
     }
 
-    .field textarea { min-height: 85px; resize: vertical; line-height: 1.6; }
+    .field textarea {
+      min-height: 85px;
+      resize: vertical;
+      line-height: 1.6;
+    }
 
-    .study-list { display: flex; flex-direction: column; gap: 9px; }
+    .study-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
 
     .study-row {
       display: grid;
@@ -424,7 +505,10 @@
       background: #fbfdfb;
     }
 
-    .study-name { font-size: 14px; font-weight: 700; }
+    .study-name {
+      font-size: 14px;
+      font-weight: 700;
+    }
 
     .study-hint {
       display: block;
@@ -434,7 +518,11 @@
       font-weight: 400;
     }
 
-    .study-input-wrap { display: flex; align-items: center; gap: 5px; }
+    .study-input-wrap {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
 
     .study-input {
       width: 100%;
@@ -447,7 +535,10 @@
       font-size: 16px;
     }
 
-    .study-unit { color: var(--muted); font-size: 12px; }
+    .study-unit {
+      color: var(--muted);
+      font-size: 12px;
+    }
 
     .total-box {
       display: flex;
@@ -459,10 +550,22 @@
       background: var(--green-light);
     }
 
-    .total-box span { color: var(--green-dark); font-size: 13px; font-weight: 700; }
-    .total-box strong { color: var(--green-dark); font-size: 22px; }
+    .total-box span {
+      color: var(--green-dark);
+      font-size: 13px;
+      font-weight: 700;
+    }
 
-    .sleep-options { display: flex; justify-content: space-between; gap: 5px; }
+    .total-box strong {
+      color: var(--green-dark);
+      font-size: 22px;
+    }
+
+    .sleep-options {
+      display: flex;
+      justify-content: space-between;
+      gap: 5px;
+    }
 
     .sleep-option {
       flex: 1;
@@ -476,7 +579,11 @@
       font-size: 11px;
     }
 
-    .sleep-option .emoji { display: block; margin-bottom: 5px; font-size: 23px; }
+    .sleep-option .emoji {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 23px;
+    }
 
     .sleep-option.active {
       border: 2px solid var(--green);
@@ -485,7 +592,11 @@
       font-weight: 800;
     }
 
-    .photo-picker { display: flex; align-items: center; gap: 12px; }
+    .photo-picker {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
 
     .photo-preview {
       display: flex;
@@ -502,7 +613,11 @@
       text-align: center;
     }
 
-    .photo-preview img { width: 100%; height: 100%; object-fit: cover; }
+    .photo-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
 
     .upload-btn {
       display: inline-block;
@@ -515,9 +630,18 @@
       cursor: pointer;
     }
 
-    .notice { margin-top: 7px; color: var(--muted); font-size: 10px; line-height: 1.5; }
+    .notice {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.5;
+    }
 
-    .form-buttons { display: flex; gap: 9px; margin-top: 22px; }
+    .form-buttons {
+      display: flex;
+      gap: 9px;
+      margin-top: 22px;
+    }
 
     .form-buttons button {
       flex: 1;
@@ -527,8 +651,15 @@
       font-weight: 800;
     }
 
-    .save-btn { background: var(--green); color: #fff; }
-    .cancel-btn { background: var(--bg); color: var(--muted); }
+    .save-btn {
+      background: var(--green);
+      color: #fff;
+    }
+
+    .cancel-btn {
+      background: var(--bg);
+      color: var(--muted);
+    }
 
     .delete-btn {
       width: 100%;
@@ -571,10 +702,30 @@
       margin-bottom: 20px;
     }
 
-    .stat-box { padding: 15px 10px; border-radius: 13px; background: var(--green-light); text-align: center; }
-    .stat-label { color: var(--green-dark); font-size: 11px; }
-    .stat-value { margin-top: 5px; color: var(--green-dark); font-size: 22px; font-weight: 800; }
-    .stats-heading { margin: 20px 0 12px; font-size: 14px; font-weight: 800; }
+    .stat-box {
+      padding: 15px 10px;
+      border-radius: 13px;
+      background: var(--green-light);
+      text-align: center;
+    }
+
+    .stat-label {
+      color: var(--green-dark);
+      font-size: 11px;
+    }
+
+    .stat-value {
+      margin-top: 5px;
+      color: var(--green-dark);
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .stats-heading {
+      margin: 20px 0 12px;
+      font-size: 14px;
+      font-weight: 800;
+    }
 
     .bar-row {
       display: grid;
@@ -585,9 +736,24 @@
       font-size: 12px;
     }
 
-    .bar-bg { height: 11px; overflow: hidden; border-radius: 10px; background: #edf1ed; }
-    .bar-fill { height: 100%; border-radius: 10px; background: var(--green); }
-    .bar-value { color: var(--muted); text-align: right; font-size: 11px; }
+    .bar-bg {
+      height: 11px;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #edf1ed;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 10px;
+      background: var(--green);
+    }
+
+    .bar-value {
+      color: var(--muted);
+      text-align: right;
+      font-size: 11px;
+    }
 
     .goal-image {
       display: block;
@@ -638,9 +804,15 @@
       background: rgba(0, 0, 0, .88);
     }
 
-    .photo-modal.show { display: flex; }
+    .photo-modal.show {
+      display: flex;
+    }
 
-    .photo-modal img { max-width: 100%; max-height: 90vh; object-fit: contain; }
+    .photo-modal img {
+      max-width: 100%;
+      max-height: 90vh;
+      object-fit: contain;
+    }
 
     .photo-modal button {
       position: absolute;
@@ -656,20 +828,43 @@
     }
 
     @media (max-width: 390px) {
-      .app { padding-right: 10px; padding-left: 10px; }
-      .brand { font-size: 18px; }
-      .header-actions { gap: 4px; }
-      .header-btn { padding: 7px 8px; font-size: 11px; }
-      .study-row { grid-template-columns: minmax(0, 1fr) 95px; }
-      .day { min-height: 49px; }
+      .app {
+        padding-right: 10px;
+        padding-left: 10px;
+      }
+
+      .brand {
+        font-size: 18px;
+      }
+
+      .header-actions {
+        gap: 4px;
+      }
+
+      .header-btn {
+        padding: 7px 8px;
+        font-size: 11px;
+      }
+
+      .study-row {
+        grid-template-columns: minmax(0, 1fr) 95px;
+      }
+
+      .day {
+        min-height: 49px;
+      }
     }
 
-    #statsOverlay, #goalOverlay, #goalEditOverlay {
+    #statsOverlay,
+    #goalOverlay,
+    #goalEditOverlay {
       align-items: center;
       justify-content: center;
     }
 
-    #statsOverlay .sheet, #goalOverlay .sheet, #goalEditOverlay .sheet {
+    #statsOverlay .sheet,
+    #goalOverlay .sheet,
+    #goalEditOverlay .sheet {
       width: 100%;
       max-width: 500px;
       max-height: 85vh;
@@ -757,7 +952,8 @@
             <div class="study-row">
               <div class="study-name">国語<span class="study-hint">『銀の匙』をじっくり読む</span></div>
               <div class="study-input-wrap">
-                <input class="study-input" type="number" id="minutes-japanese" min="0" max="1440" step="1" placeholder="0">
+                <input class="study-input" type="number" id="minutes-japanese" min="0" max="1440" step="1"
+                  placeholder="0">
                 <span class="study-unit">分</span>
               </div>
             </div>
@@ -802,7 +998,8 @@
               <label class="upload-btn" for="photoInput">写真を選ぶ</label>
               <input id="photoInput" type="file" accept="image/*" hidden>
               <div class="notice">今日の一枚を記録しよう。<br>写真はGoogle Driveに保存されます。</div>
-              <button type="button" class="small-btn" id="removePhotoBtn" style="margin-top:7px;display:none;">写真を削除</button>
+              <button type="button" class="small-btn" id="removePhotoBtn"
+                style="margin-top:7px;display:none;">写真を削除</button>
             </div>
           </div>
         </div>
@@ -836,10 +1033,22 @@
         <button class="period-tab" data-period="all">全期間</button>
       </div>
       <div class="stats-summary">
-        <div class="stat-box"><div class="stat-label">総学習時間</div><div class="stat-value" id="statTotal">0時間</div></div>
-        <div class="stat-box"><div class="stat-label">学習した日数</div><div class="stat-value" id="statDays">0日</div></div>
-        <div class="stat-box"><div class="stat-label">1日平均</div><div class="stat-value" id="statAverage">0分</div></div>
-        <div class="stat-box"><div class="stat-label">睡眠の質平均</div><div class="stat-value" id="statSleep">－</div></div>
+        <div class="stat-box">
+          <div class="stat-label">総学習時間</div>
+          <div class="stat-value" id="statTotal">0時間</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">学習した日数</div>
+          <div class="stat-value" id="statDays">0日</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">1日平均</div>
+          <div class="stat-value" id="statAverage">0分</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">睡眠の質平均</div>
+          <div class="stat-value" id="statSleep">－</div>
+        </div>
       </div>
       <div class="stats-heading">科目別の学習時間</div>
       <div id="categoryBars"></div>
@@ -849,12 +1058,14 @@
   <!-- 目標モーダル -->
   <div class="overlay" id="goalOverlay">
     <div class="sheet">
+
       <div class="sheet-head">
         <div class="sheet-title">🎯 目標</div>
         <button class="close-btn" data-close="goalOverlay">×</button>
       </div>
-      <div id="goalDisplay"></div>
-      <button class="goal-edit-btn" id="editGoalBtn">目標を編集する</button>
+
+      <img class="goal-image" src="./mindmap.jpg" alt="学習目標のマインドマップ">
+
     </div>
   </div>
 
@@ -1863,116 +2074,11 @@
       });
     }
 
-    /* 目標 */
-
-    function loadGoal() {
-      try {
-        return JSON.parse(localStorage.getItem(GOAL_KEY)) || {
-          text: "",
-          photo: ""
-        };
-      } catch {
-        return { text: "", photo: "" };
-      }
-    }
-
-    let goal = loadGoal();
+    /* =========================================
+   目標
+========================================= */
 
     document.getElementById("goalBtn").addEventListener("click", () => {
-      renderGoal();
-      openOverlay("goalOverlay");
-    });
-
-    function renderGoal() {
-      const container = document.getElementById("goalDisplay");
-      container.innerHTML = "";
-
-      if (goal.photo) {
-        const img = document.createElement("img");
-        img.className = "goal-image";
-        img.src = goal.photo;
-        img.alt = "目標の画像";
-        container.appendChild(img);
-      }
-
-      if (goal.text) {
-        const text = document.createElement("div");
-        text.className = "goal-text";
-        text.textContent = goal.text;
-        container.appendChild(text);
-      }
-
-      if (!goal.photo && !goal.text) {
-        const empty = document.createElement("div");
-        empty.className = "goal-empty";
-        empty.textContent = "目標を設定してみましょう。目指す未来をいつでも確認できます。";
-        container.appendChild(empty);
-      }
-    }
-
-    document.getElementById("editGoalBtn").addEventListener("click", () => {
-      document.getElementById("goalTextInput").value = goal.text || "";
-      currentGoalPhoto = goal.photo || "";
-      updateGoalPhotoPreview();
-      closeOverlay("goalOverlay");
-      openOverlay("goalEditOverlay");
-    });
-
-    document.getElementById("goalPhotoInput").addEventListener("change", event => {
-      const file = event.target.files[0];
-      if (!file) return;
-
-      if (!file.type.startsWith("image/")) {
-        alert("画像ファイルを選択してください。");
-        return;
-      }
-
-      const reader = new FileReader();
-
-      reader.onload = () => {
-        currentGoalPhoto = reader.result;
-        updateGoalPhotoPreview();
-      };
-
-      reader.onerror = () => alert("画像を読み込めませんでした。");
-      reader.readAsDataURL(file);
-    });
-
-    function updateGoalPhotoPreview() {
-      const preview = document.getElementById("goalPhotoPreview");
-
-      if (currentGoalPhoto) {
-        preview.innerHTML = "";
-        const img = document.createElement("img");
-        img.src = currentGoalPhoto;
-        img.alt = "目標画像";
-        preview.appendChild(img);
-      } else {
-        preview.innerHTML = "🖼️<br>画像";
-      }
-    }
-
-    document.getElementById("removeGoalPhotoBtn").addEventListener("click", () => {
-      currentGoalPhoto = "";
-      document.getElementById("goalPhotoInput").value = "";
-      updateGoalPhotoPreview();
-    });
-
-    document.getElementById("saveGoalBtn").addEventListener("click", () => {
-      goal = {
-        text: document.getElementById("goalTextInput").value.trim(),
-        photo: currentGoalPhoto
-      };
-
-      try {
-        localStorage.setItem(GOAL_KEY, JSON.stringify(goal));
-      } catch (error) {
-        alert("目標を保存できませんでした。画像の容量が大きすぎる可能性があります。");
-        return;
-      }
-
-      closeOverlay("goalEditOverlay");
-      renderGoal();
       openOverlay("goalOverlay");
     });
 
@@ -2008,4 +2114,5 @@
     init();
   </script>
 </body>
+
 </html>
