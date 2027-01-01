@@ -19,16 +19,16 @@
 
   <style>
     :root {
-      --green: #4d8b68;
-      --green-dark: #356b4d;
-      --green-light: #e8f2eb;
-      --bg: #f4f7f4;
-      --card: #ffffff;
-      --text: #34443a;
-      --muted: #829087;
-      --border: #e3ebe5;
-      --orange: #e9a45b;
-      --shadow: 0 4px 18px rgba(40, 75, 50, .07);
+      --green: #397BC1;
+      --green-dark: #244A73;
+      --green-light: #E5F0FC;
+      --bg: #F1F6FC;
+      --card: #FFFFFF;
+      --text: #34465A;
+      --muted: #8493A5;
+      --border: #DFE8F2;
+      --orange: #E9A45B;
+      --shadow: 0 4px 18px rgba(36, 74, 115, .07);
     }
 
     * {
@@ -273,6 +273,24 @@
       font-size: 12px;
     }
 
+    .record-date {
+      margin-bottom: 12px;
+      color: var(--green-dark);
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .record-date .today-label {
+      display: inline-block;
+      margin-left: 7px;
+      padding: 3px 8px;
+      border-radius: 12px;
+      background: var(--green-light);
+      color: var(--green-dark);
+      font-size: 10px;
+      vertical-align: middle;
+    }
+
     .record-subjects {
       display: flex;
       flex-wrap: wrap;
@@ -381,7 +399,7 @@
       color: #fff;
       font-size: 14px;
       font-weight: 800;
-      box-shadow: 0 5px 18px rgba(45, 105, 65, .25);
+      box-shadow: 0 5px 18px rgba(57, 123, 193, .25);
     }
 
     .fab span {
@@ -397,7 +415,7 @@
       align-items: flex-end;
       justify-content: center;
       padding: 12px;
-      background: rgba(20, 35, 25, .42);
+      background: rgba(25, 45, 70, .42);
     }
 
     .overlay.show {
@@ -740,7 +758,7 @@
       height: 11px;
       overflow: hidden;
       border-radius: 10px;
-      background: #edf1ed;
+      background: #E8EEF5;
     }
 
     .bar-fill {
@@ -869,6 +887,58 @@
       max-width: 500px;
       max-height: 85vh;
       border-radius: 20px;
+    }
+
+
+    .goal-section-title {
+      margin: 22px 0 12px;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--green-dark);
+    }
+
+    .goal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .goal-item {
+      padding: 13px;
+      border-radius: 13px;
+      background: var(--green-light);
+    }
+
+    .goal-item-title {
+      margin-bottom: 9px;
+      color: var(--green-dark);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .goal-item ul {
+      margin: 0;
+      padding-left: 17px;
+      color: var(--text);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .goal-item li {
+      margin-bottom: 5px;
+    }
+
+    .goal-footer {
+      margin-top: 17px;
+      color: var(--muted);
+      font-size: 11px;
+      text-align: center;
+    }
+
+    @media (max-width: 390px) {
+      .goal-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
@@ -1066,10 +1136,56 @@
 
       <img class="goal-image" src="./mindmap.jpg" alt="学習目標のマインドマップ">
 
+      <div class="goal-section-title">今年の行動目標</div>
+
+      <div class="goal-grid">
+
+        <div class="goal-item">
+          <div class="goal-item-title">💻 シビックテック</div>
+          <ul>
+            <li>論文を1本、学会に提出する。</li>
+            <li>語学学習を継続する。</li>
+            <li>寄付・募金する。</li>
+          </ul>
+        </div>
+
+        <div class="goal-item">
+          <div class="goal-item-title">🌿 健康</div>
+          <ul>
+            <li>柔軟性（首・肩甲骨・股関節）を上げる。</li>
+            <li>目の疲れを取る。</li>
+          </ul>
+        </div>
+
+        <div class="goal-item">
+          <div class="goal-item-title">🏡 家族</div>
+          <ul>
+            <li>色んなところにお出かけする。</li>
+            <li>のんびりする。</li>
+            <li>一緒に読書する。</li>
+          </ul>
+        </div>
+
+        <div class="goal-item">
+          <div class="goal-item-title">☀️ 運気を上げる</div>
+          <ul>
+            <li>朝日を浴びる。</li>
+            <li>窓・玄関の掃除。</li>
+            <li>参拝する。</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="goal-footer">
+        日々の小さな積み重ねを大切に。
+      </div>
+
+
     </div>
   </div>
 
-  <!-- 目標編集モーダル -->
+  <!-- 目標編集モーダル 
   <div class="overlay" id="goalEditOverlay">
     <div class="sheet">
       <div class="sheet-head">
@@ -1097,7 +1213,7 @@
         <button class="save-btn" type="button" id="saveGoalBtn">保存する</button>
       </div>
     </div>
-  </div>
+  </div>　-->
 
   <!-- 写真拡大 -->
   <div class="photo-modal" id="photoModal">
@@ -1277,9 +1393,9 @@
     const quotes = [
       { text: "孤独は人を聡明にする。それに耐えられる人でないと偉業は達成できない。", author: "美輪明宏" },
       { text: "人は時に健気に生きているだけで誰かを救っていることがある。", author: "東野圭吾" },
-      { text: "上手くいっている時ほど、謙虚な気持ちを忘れずに", author: "-" },
-      { text: "努力は夢中に勝てない。", author: "-" },
-      { text: "感謝の気持ちを忘れずに。", author: "-" },
+      { text: "上手くいっている時ほど、謙虚な気持ちを忘れずに", author: "齋藤仁志" },
+      { text: "努力は夢中に勝てない。", author: "齋藤仁志" },
+      { text: "感謝の気持ちを忘れずに。", author: "齋藤仁志" },
       { text: "継続は力なり。", author: "ことわざ" },
       { text: "Appleが電話を再発明する。", author: "スティーブ・ジョブズ" }
     ];
@@ -1495,102 +1611,171 @@
       renderList();
     });
 
-    /* 日別記録表示 */
+    /* 直近7日間の日記表示 */
 
     function renderList() {
       const container = document.getElementById("recordList");
-      const record = getRecord(selectedDate);
-
-      document.getElementById("listTitle").textContent = formatDate(selectedDate);
       container.innerHTML = "";
 
-      if (!record) {
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+
+      const recentRecords = [];
+
+      // 今日を含む直近7日間を取得
+      for (let i = 0; i < 7; i++) {
+        const date = new Date(today);
+        date.setDate(today.getDate() - i);
+
+        const key = dateString(date);
+        const record = getRecord(key);
+
+        if (record) {
+          recentRecords.push(record);
+        }
+      }
+
+      document.getElementById("listTitle").textContent =
+        "直近7日間の日記";
+
+      document.getElementById("listSub").textContent =
+        `${recentRecords.length}日分の記録`;
+
+      // 記録がない場合
+      if (recentRecords.length === 0) {
         container.innerHTML = `
-          <div class="record-card empty">
-            まだ学習記録はありません。<br>
-            今日の学習を記録してみましょう！
-          </div>
-        `;
-        document.getElementById("listSub").textContent = "";
+      <div class="record-card empty">
+        まだ日記がありません。<br>
+        今日の学習を記録してみましょう！
+      </div>
+    `;
         return;
       }
 
-      const total = getTotal(record);
-      document.getElementById("listSub").textContent = `合計 ${formatMinutes(total)}`;
+      // 新しい日付から順番に表示
+      recentRecords.forEach(record => {
+        const date = parseDate(record.date);
 
-      const card = document.createElement("div");
-      card.className = "record-card";
+        const weekday = [
+          "日", "月", "火", "水", "木", "金", "土"
+        ][date.getDay()];
 
-      const totalArea = document.createElement("div");
-      totalArea.className = "record-total";
+        const isToday = record.date === dateString(today);
+        const total = getTotal(record);
 
-      const totalLabel = document.createElement("span");
-      totalLabel.textContent = "今日の学習時間";
+        const card = document.createElement("div");
+        card.className = "record-card";
 
-      const totalValue = document.createElement("strong");
-      totalValue.textContent = formatMinutes(total);
+        // 日付
+        const dateArea = document.createElement("div");
+        dateArea.className = "record-date";
 
-      totalArea.append(totalLabel, totalValue);
-      card.appendChild(totalArea);
+        dateArea.textContent =
+          `${date.getMonth() + 1}月${date.getDate()}日（${weekday}）`;
 
-      const chips = document.createElement("div");
-      chips.className = "record-subjects";
+        if (isToday) {
+          const badge = document.createElement("span");
+          badge.className = "today-label";
+          badge.textContent = "今日";
+          dateArea.appendChild(badge);
+        }
 
-      record.items.forEach(item => {
-        const category = categories.find(c => c.id === item.category);
-        if (!category || !Number(item.minutes)) return;
+        card.appendChild(dateArea);
 
-        const chip = document.createElement("span");
-        chip.className = "subject-chip";
-        chip.textContent = `${category.name} ${item.minutes}分`;
-        chips.appendChild(chip);
-      });
+        // 合計学習時間
+        const totalArea = document.createElement("div");
+        totalArea.className = "record-total";
 
-      card.appendChild(chips);
+        const totalLabel = document.createElement("span");
+        totalLabel.textContent = "学習時間";
 
-      const meta = document.createElement("div");
-      meta.className = "record-meta";
+        const totalValue = document.createElement("strong");
+        totalValue.textContent = formatMinutes(total);
 
-      if (record.sleep) {
-        const sleep = document.createElement("span");
-        sleep.textContent = `睡眠 ${sleepLabels[record.sleep] || ""}`;
-        meta.appendChild(sleep);
-      }
+        totalArea.append(totalLabel, totalValue);
+        card.appendChild(totalArea);
 
-      card.appendChild(meta);
+        // 科目別の学習時間
+        if (record.items && record.items.length > 0) {
+          const chips = document.createElement("div");
+          chips.className = "record-subjects";
 
-      if (record.photo) {
-        const img = document.createElement("img");
-        img.className = "record-photo";
-        img.src = record.photo;
-        img.alt = "今日の一枚";
+          record.items.forEach(item => {
+            const category = categories.find(
+              c => c.id === item.category
+            );
 
-        img.addEventListener("click", () => {
-          document.getElementById("largePhoto").src = record.photo;
-          document.getElementById("photoModal").classList.add("show");
+            if (!category || !Number(item.minutes)) return;
+
+            const chip = document.createElement("span");
+            chip.className = "subject-chip";
+            chip.textContent =
+              `${category.name} ${item.minutes}分`;
+
+            chips.appendChild(chip);
+          });
+
+          card.appendChild(chips);
+        }
+
+        // 睡眠
+        if (record.sleep) {
+          const meta = document.createElement("div");
+          meta.className = "record-meta";
+
+          const sleep = document.createElement("span");
+          sleep.textContent =
+            `睡眠 ${sleepLabels[record.sleep] || ""}`;
+
+          meta.appendChild(sleep);
+          card.appendChild(meta);
+        }
+
+        // 写真
+        if (record.photo) {
+          const img = document.createElement("img");
+
+          img.className = "record-photo";
+          img.src = record.photo;
+          img.alt = "今日の一枚";
+
+          img.addEventListener("click", () => {
+            document.getElementById("largePhoto").src =
+              record.photo;
+
+            document.getElementById("photoModal")
+              .classList.add("show");
+          });
+
+          card.appendChild(img);
+        }
+
+        // コメント
+        if (record.comment) {
+          const comment = document.createElement("div");
+          comment.className = "record-comment";
+          comment.textContent = record.comment;
+
+          card.appendChild(comment);
+        }
+
+        // 編集ボタン
+        const actions = document.createElement("div");
+        actions.className = "record-actions";
+
+        const editButton = document.createElement("button");
+        editButton.className = "small-btn";
+        editButton.textContent = "編集する";
+
+        editButton.addEventListener("click", () => {
+          openForm(record.id);
         });
 
-        card.appendChild(img);
-      }
+        actions.appendChild(editButton);
+        card.appendChild(actions);
 
-      if (record.comment) {
-        const comment = document.createElement("div");
-        comment.className = "record-comment";
-        comment.textContent = record.comment;
-        card.appendChild(comment);
-      }
-
-      const actions = document.createElement("div");
-      actions.className = "record-actions";
-
-      const editButton = document.createElement("button");
-      editButton.className = "small-btn";
-      editButton.textContent = "編集する";
-      editButton.addEventListener("click", () => openForm(record.id));
-
-      actions.appendChild(editButton);
-      card.appendChild(actions);
-      container.appendChild(card);
+        container.appendChild(card);
+      });
     }
 
     /* フォームの開閉 */
