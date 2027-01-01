@@ -1500,10 +1500,20 @@
 
     function saveRecords() {
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(records));
+        // 写真データはGoogle Driveに保存されているため、
+        // localStorageには写真以外の情報だけを保存する
+        const cacheRecords = records.map(record => {
+          const { photo, ...data } = record;
+          return data;
+        });
+
+        localStorage.setItem(
+          STORAGE_KEY,
+          JSON.stringify(cacheRecords)
+        );
+
       } catch (error) {
-        console.error(error);
-        alert("保存できませんでした。");
+        console.error("ローカルキャッシュの保存に失敗しました:", error);
       }
     }
 
@@ -1620,40 +1630,57 @@
       const today = new Date();
       today.setHours(0, 0, 0, 0);
 
-      const recentRecords = [];
+      // 今日以外の日付が選択されている場合は、その日だけ表示
+      const isSelectedDate = selectedDate !== dateString(today);
 
-      // 今日を含む直近7日間を取得
-      for (let i = 0; i < 7; i++) {
-        const date = new Date(today);
-        date.setDate(today.getDate() - i);
+      let displayRecords = [];
 
-        const key = dateString(date);
-        const record = getRecord(key);
+      if (isSelectedDate) {
+        const record = getRecord(selectedDate);
 
         if (record) {
-          recentRecords.push(record);
+          displayRecords.push(record);
         }
+
+        document.getElementById("listTitle").textContent =
+          formatDate(selectedDate);
+
+        document.getElementById("listSub").textContent =
+          record ? `合計 ${formatMinutes(getTotal(record))}` : "記録なし";
+
+      } else {
+        // 今日を含む直近7日間
+        for (let i = 0; i < 7; i++) {
+          const date = new Date(today);
+          date.setDate(today.getDate() - i);
+
+          const record = getRecord(dateString(date));
+
+          if (record) {
+            displayRecords.push(record);
+          }
+        }
+
+        document.getElementById("listTitle").textContent =
+          "直近7日間の日記";
+
+        document.getElementById("listSub").textContent =
+          `${displayRecords.length}日分の記録`;
       }
 
-      document.getElementById("listTitle").textContent =
-        "直近7日間の日記";
-
-      document.getElementById("listSub").textContent =
-        `${recentRecords.length}日分の記録`;
-
       // 記録がない場合
-      if (recentRecords.length === 0) {
+      if (displayRecords.length === 0) {
         container.innerHTML = `
       <div class="record-card empty">
-        まだ日記がありません。<br>
+        まだ学習記録はありません。<br>
         今日の学習を記録してみましょう！
       </div>
     `;
         return;
       }
 
-      // 新しい日付から順番に表示
-      recentRecords.forEach(record => {
+      // 記録を表示
+      displayRecords.forEach(record => {
         const date = parseDate(record.date);
 
         const weekday = [
@@ -1777,6 +1804,7 @@
         container.appendChild(card);
       });
     }
+
 
     /* フォームの開閉 */
 
